@@ -8,6 +8,14 @@ $company = trim($_POST['company'] ?? '');
 
 try {
 
+    // EMAIL VALIDATION
+    IsEmailValid($email); 
+
+    // CHECK IF EMAIL EXISTS
+    if (DoesEmailExist($email, $pdo)) {     
+        exit; // Stop execution if email exists
+    }
+
     // Insert data into authentication table
     $sql = "INSERT INTO authentication(email, department, company) VALUES(:email, :department, :company)";
 
