@@ -1,6 +1,7 @@
 <?php 
 
 require_once "./config/database.php";
+require_once "./helpers/validation.php";
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
@@ -10,6 +11,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $cell = trim($_POSTs['cell'] ?? '');
     $deparment = trim($_POST['department'] ?? '');
     $company = trim($_POST['company'] ?? '');
+
+    // EMAIL VALIDATION
+    IsEmailValid($email);
 
     // Insert data into contacts table
     $sql = "INSERT INTO contacts(name, surname, email, cell, department, company) VALUES(:name, :surname, :email, :cell, :department, :company)";
