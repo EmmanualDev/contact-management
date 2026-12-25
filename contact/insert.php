@@ -15,6 +15,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // EMAIL VALIDATION
     IsEmailValid($email);
 
+    // CHECK IF EMAIL EXISTS
+    if (DoesEmailExist($email, $pdo)) {
+        exit; // Stop execution if email exists
+    }
+
     // Insert data into contacts table
     $sql = "INSERT INTO contacts(name, surname, email, cell, department, company) VALUES(:name, :surname, :email, :cell, :department, :company)";
 
