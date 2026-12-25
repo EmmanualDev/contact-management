@@ -10,6 +10,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $deparment = trim($_POST['department'] ?? '');
     $company = trim($_POST['company'] ?? '');
 
+    // EMAIL VALIDATION
+    IsEmailValid($email);
+
+    // CHECK IF EMAIL EXISTS
+    if (DoesEmailExist($email, $pdo)) {
+        exit; // Stop execution if email exists
+    }   
+
     // Update data in contacts table
     $sql = "UPDATE contacts SET name = :name, surname = :surname, email = :email, cell = :cell, department = :department, company = :company WHERE id = :id";
 
