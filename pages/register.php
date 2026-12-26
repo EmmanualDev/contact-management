@@ -34,7 +34,7 @@
                         <input type="text" name="company" placeholder="Company Name" required>
 
                         <span class="form-sub-text">
-                            Already have an account? <a href="../pages/login.php">Login</a>
+                            Already have an account? <a href="index.php?page=login">Login</a>
                         </span>
 
                         <button type="submit">Register</button>
