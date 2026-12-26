@@ -27,7 +27,7 @@ body {
 }
 
 /* SETTING STYLES FOR REGISTER FORM CONTAINER */
-.register-form-container {
+.form-container {
     flex: 1;
     display: flex;
     justify-content: center;
@@ -78,19 +78,19 @@ body {
     outline: none;  
 }
 
-.register-text {
+.form-header-text {
     font-size: 1.5rem;
     font-weight: bold;
     color: #163A63;
 }
 
-.login-text {
+.form-sub-text {
     font-size: 1rem;
     color: #163A63;
 }
 
 /* Aligning text of third column */
-.form-group .login-text {
+.form-group .form-sub-text {
     text-align: right;
 }
 
