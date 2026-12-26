@@ -10,5 +10,8 @@
 </head>
 <body>
     
+    //DISPLAYING REGISTER PAGE
+    <?php include 'pages/register.php'; ?>
+    
 </body>
 </html>
