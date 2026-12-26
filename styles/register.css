@@ -26,3 +26,14 @@
     padding: 20px;
     justify-content: center;
 }
+
+/* SETTING STYLES FOR FORM GROUP */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* SETTING STYLES FOR COLUMN CONTAINER */
+.column-container {
+    width: 30vw;
+}
