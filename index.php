@@ -10,8 +10,10 @@
 </head>
 <body>
     
-    //DISPLAYING REGISTER PAGE
-    <?php include 'pages/register.php'; ?>
+    <?php 
+    // Displaying the register page content
+    include 'pages/register.php'; 
+    ?>
     
 </body>
 </html>
