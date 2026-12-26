@@ -45,7 +45,14 @@
              <div class="fourth-column">
                 <button type="submit" class="register-btn">Register</button>
              </div>
+        </div>
+     </section>
 
+     <section class="footer-container">
+        <div class="footer">
+            <footer>
+                &copy; 2026 Kobi
+            </footer>
         </div>
      </section>
 
