@@ -36,4 +36,11 @@
 /* SETTING STYLES FOR COLUMN CONTAINER */
 .column-container {
     width: 30vw;
+    border: 1px solid lightgray;
+    border-radius: 20px;
+    padding: 3rem;
+}
+
+.first-column {
+    text-align: center;
 }
