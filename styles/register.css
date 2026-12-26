@@ -85,3 +85,18 @@
 .third-column {
     text-align: right;
 }
+
+.fourth-column button{
+    width: 150px;
+    border: 1px solid lightgray;
+    border-radius: 30px;
+    padding: 10px;
+    background-color: #163A63;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.fourth-column button:hover {
+    background-color: #D4AF62;
+    border: 1px solid lightgray;
+}
