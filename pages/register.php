@@ -22,7 +22,7 @@
             <!-- FIRST COLUMN -->
             <div class="first-column">
              <span class="register-text">
-                Register
+                Register Form
              </span>
             </div>
             <!-- SECOND COLUMN -->
