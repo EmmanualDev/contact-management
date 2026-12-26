@@ -1,3 +1,20 @@
+<?php
+
+$routes = require __DIR__ . '/config/routes.php';
+
+// Get requested page
+$page = $_GET['page'] ?? 'register';
+
+// Check if the requested page exists in the routes
+if (array_key_exists($page, $routes)) {
+
+    $pageFile = __DIR__ . '/' . $routes[$page];
+}else {
+    http_response_code(404);
+    $pageFile = __DIR__ . '/pages/404.php';
+}
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,10 +27,7 @@
 </head>
 <body>
     
-    <?php 
-    // Displaying the register page content
-    include 'pages/register.php'; 
-    ?>
+    <?php require $pageFile; ?>
     
 </body>
 </html>
