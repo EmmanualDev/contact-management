@@ -60,6 +60,16 @@
     padding: 20px;
 }
 
+.second-column .form-group input:hover {
+    border: 1px solid #163A63;
+
+}
+
+.second-column .form-group input:focus {
+    border: 1px solid #D4AF62;
+    outline: none;  
+}
+
 .register-text {
     font-size: 1.5rem;
     font-weight: bold;
