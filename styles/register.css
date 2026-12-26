@@ -31,7 +31,11 @@
 .form-group {
     display: flex;
     flex-direction: column;
+
+    /* setting gap between form elements */
+    gap: 1rem;
 }
+
 
 /* SETTING STYLES FOR COLUMN CONTAINER */
 .column-container {
@@ -48,6 +52,12 @@
 /* SETTING STYLES FOR FIRST COLUMN */
 .first-column {
     text-align: center;
+}
+
+.second-column .form-group input {
+    border:1px solid lightgray;
+    border-radius: 30px;
+    padding: 20px;
 }
 
 .register-text {
