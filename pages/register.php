@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./styles/register.css">
+    <link rel="stylesheet" href="../styles/register.css">
 
     <title>KOBI - Register</title>
 </head>
@@ -34,7 +34,7 @@
                         <input type="text" name="company" placeholder="Company Name" required>
 
                         <span class="form-sub-text">
-                            Already have an account? <a href="pages/login.php">Login</a>
+                            Already have an account? <a href="../pages/login.php">Login</a>
                         </span>
 
                         <button type="submit">Register</button>
