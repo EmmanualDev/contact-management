@@ -29,7 +29,7 @@
             <div class="second-column">
                 <form action="" method="" class="register-form">
                 <div class="form-group">
-                    <input type="text" name="email" placeholder="Email Address" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
                     <input type="password" name="password" placeholder="Password" required>
                     <input type="text" name="company" placeholder="Company Name" required>
                 </div>
