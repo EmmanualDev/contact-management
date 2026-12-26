@@ -33,7 +33,7 @@
                         <input type="password" name="password" placeholder="Password" required>
 
                         <span class="form-sub-text">
-                            Don't have an account? <a href="../pages/register.php">Register</a>
+                            Don't have an account? <a href="index.php?page=register">Register</a>
                         </span>
 
                         <button type="submit">Login</button>
