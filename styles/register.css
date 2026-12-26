@@ -90,11 +90,11 @@ body {
 }
 
 /* Aligning text of third column */
-.third-column {
+.form-group .login-text {
     text-align: right;
 }
 
-.fourth-column button{
+.form-group button{
     width: 30%;
     border: 1px solid lightgray;
     border-radius: 30px;
@@ -104,7 +104,7 @@ body {
     cursor: pointer;
 }
 
-.fourth-column button:hover {
+.form-group button:hover {
     background-color: #D4AF62;
     border: 1px solid lightgray;
 }
