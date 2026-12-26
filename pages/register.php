@@ -32,19 +32,15 @@
                         <input type="email" name="email" placeholder="Email Address" required>
                         <input type="password" name="password" placeholder="Password" required>
                         <input type="text" name="company" placeholder="Company Name" required>
+
+                        <span class="login-text">
+                            Already have an account? <a href="login.php">Login</a>
+                        </span>
+
+                        <button type="submit" class="register-btn">Register</button>
                     </div>
                 </form>
             </div>
-            <!-- THIRD COLUMN -->
-             <div class="third-column">
-                <span class="login-text">
-                    Already have an account? <a href="login.php">Login</a>
-                </span>
-             </div>
-            <!-- FOURTH COLUMN -->
-             <div class="fourth-column">
-                <button type="submit" class="register-btn">Register</button>
-             </div>
         </div>
      </section>
 
