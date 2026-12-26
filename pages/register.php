@@ -9,7 +9,11 @@
 </head>
 <body>
 
-    <h1>TESTING register page</h1>
+    <section class="header-container">
+        <div class="header">
+            <span class="header-text">Kobi</span>
+        </div>
+    </section>
 
 </body>
 </html>
