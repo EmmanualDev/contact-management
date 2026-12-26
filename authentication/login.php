@@ -28,7 +28,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $_SESSION['email'] = $user['email'];
 
         //redirect user to dashboard
-        //CODE GOES HERE...
+        header('Location: index.php?page=dashboard');
         exit();
     }
     else {
