@@ -17,27 +17,27 @@
     </section>
 
     <!-- Register Form Section -->
-     <section class="register-form-container">
+     <section class="form-container">
         <div class="column-container">
             <!-- FIRST COLUMN -->
             <div class="first-column">
-             <span class="register-text">
+             <span class="form-header-text">
                 Register Form
              </span>
             </div>
             <!-- SECOND COLUMN -->
             <div class="second-column">
-                <form action="" method="" class="register-form">
+                <form action="" method="">
                     <div class="form-group">
                         <input type="email" name="email" placeholder="Email Address" required>
                         <input type="password" name="password" placeholder="Password" required>
                         <input type="text" name="company" placeholder="Company Name" required>
 
-                        <span class="login-text">
+                        <span class="form-sub-text">
                             Already have an account? <a href="login.php">Login</a>
                         </span>
 
-                        <button type="submit" class="register-btn">Register</button>
+                        <button type="submit">Register</button>
                     </div>
                 </form>
             </div>
