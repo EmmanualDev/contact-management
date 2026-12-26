@@ -9,11 +9,34 @@
 </head>
 <body>
 
+    <!-- Header Section -->
     <section class="header-container">
         <div class="header">
             <span class="header-text">Kobi</span>
         </div>
     </section>
+
+    <!-- Register Form Section -->
+     <section class="register-form-container">
+        <div class="column-container">
+            <!-- FIRST COLUMN -->
+            <div class="first-column">
+             <span class="register-text">
+                Register
+             </span>
+            </div>
+            <!-- SECOND COLUMN -->
+            <div class="second-column">
+                <form action="" method="" class="register-form">
+                <div class="form-group">
+                    <input type="text" name="email" placeholder="Email Address" required>
+                    <input type="password" name="password" placeholder="Password" required>
+                    <input type="text" name="company" placeholder="Company Name" required>
+                </div>
+            </form>
+            </div>
+        </div>
+     </section>
 
 </body>
 </html>
