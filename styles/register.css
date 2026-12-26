@@ -75,3 +75,13 @@
     font-weight: bold;
     color: #163A63;
 }
+
+.login-text {
+    font-size: 1rem;
+    color: #163A63;
+}
+
+/* Aligning text of third column */
+.third-column {
+    text-align: right;
+}
