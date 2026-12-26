@@ -6,6 +6,6 @@
     border-sizing: border-box;
 }
 
-h1 {
-    color: red;
+body {
+    background-color: red;
 }
