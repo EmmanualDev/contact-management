@@ -15,7 +15,7 @@
     ];
 
     if (!in_array($pane, $allowedPanes, true)) {
-        $page = 'overview';
+        $pane = 'overview';
     }
 ?>
 <!DOCTYPE html>
@@ -49,10 +49,10 @@
                 <div class="sidebar-menu">
                     <ul>
                         <li>
-                            <a href="/contact-management/index.php?page=overview">Overview</a>
+                            <a href="/contact-management/index.php?page=dashboard&pane=overview">Overview</a>
                         </li>
                         <li>
-                           <a href="../index.php?page=contacts">Manage Contacts</a> 
+                           <a href="/contact-management/index.php?page=dashboard&pane=contacts">Manage Contacts</a> 
                         </li>
                     </ul>
                 </div>
