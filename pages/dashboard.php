@@ -29,14 +29,14 @@
         <!-- SIDEBAR CONTAINER -->
         <div class="sidebar-container">
             <div class="sidebar-body">
-
+                SIDEBAR SECTION
             </div>
         </div>
 
         <!-- CONTENT CONTAINER -->
          <div class="content-container">
             <div class="content-body">
-                
+                CONTENT SECTION
             </div>
          </div>
       </section>
