@@ -50,5 +50,14 @@
          </div>
       </section>
 
+      <!-- FOOTER SECTION -->
+        <section class="footer-container">
+            <div class="footer">
+                <footer>
+                    &copy; 2026 Kobi
+                </footer>
+            </div>
+        </section>
+
 </body>
 </html>
