@@ -6,6 +6,17 @@
     <title>KOBI - Dashboard</title>
 </head>
 <body>
-    <h1>Dashboard</h1>
+    <!-- HEADER SECTION -->
+     <section class="header-container">
+        <div class="header">
+            <span class="header-text">
+                Kobi                
+            </span>
+
+            <span class="user-email">
+                <?php ?>
+            </span>
+        </div>
+     </section>
 </body>
 </html>
