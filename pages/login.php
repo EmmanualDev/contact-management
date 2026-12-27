@@ -27,7 +27,7 @@
             </div>
             <!-- SECOND COLUMN -->
             <div class="second-column">
-                <form action="" method="">
+                <form action="authentication/login.php" method="POST">
                     <div class="form-group">
                         <input type="email" name="email" placeholder="Email Address" required>
                         <input type="password" name="password" placeholder="Password" required>
