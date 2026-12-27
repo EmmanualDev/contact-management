@@ -129,10 +129,17 @@ body {
 /* SIDEBAR AND CONTENT SECTION STYLES */
 /* STYLING FOR MAIN CONTAINER */
 .main-container{
+    flex: 1;
     display: flex;
 }
 
 /* STYLING FOR SIDEBAR */
 .sidebar-container {
-    
+    padding: 20px;
+    border-right: 1px solid lightgray;
+}
+
+/* removing bullet points */
+.sidebar-body li {
+    list-style: none;
 }
