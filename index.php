@@ -22,7 +22,7 @@ if (array_key_exists($page, $routes)) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- Connecting stylesheet to html file -->
-     <link rel="stylesheet" href="styles/register.css">
+     <link rel="stylesheet" href="styles/main.css">
     <title>KOBI - Contact Manager</title>
 </head>
 <body>
