@@ -6,6 +6,17 @@
         header("Location: /contact-management/index.php?page=login");
         exit();
     }
+
+    $page = $_GET['page'] ?? 'overview';
+
+    $allowedPages = [
+        'overview',
+        'contacts'
+    ];
+
+    if (!in_array($page, $allowedPages, true)) {
+        $page = 'overview';
+    }
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -53,7 +64,9 @@
         <!-- CONTENT CONTAINER -->
          <div class="content-container">
             <div class="content-body">
-                CONTENT SECTION
+                <?php 
+                    require "pages/$page.php";
+                ?>
             </div>
          </div>
       </section>
