@@ -116,7 +116,7 @@ body {
 }
 
 /* HEDAER STYLES */
-.header{
+.header {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -124,4 +124,15 @@ body {
 
 .header .user-email {
     color: #FFFFFF;
+}
+
+/* SIDEBAR AND CONTENT SECTION STYLES */
+/* STYLING FOR MAIN CONTAINER */
+.main-container{
+    display: flex;
+}
+
+/* STYLING FOR SIDEBAR */
+.sidebar-container {
+    
 }
