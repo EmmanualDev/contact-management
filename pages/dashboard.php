@@ -3,7 +3,7 @@
 
     // REVERT USER TO LOGIN IF DON'T HAVE A SESSION
     if (!isset($_SESSION['user_id'])) {
-        header("Location: ../index.php?page=login");
+        header("Location: /contact-management/index.php?page=login");
         exit();
     }
 ?>
