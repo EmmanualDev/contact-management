@@ -114,3 +114,14 @@ body {
     padding: 15px;
     text-align: center;
 }
+
+/* HEDAER STYLES */
+.header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header .user-email {
+    color: #FFFFFF;
+}
