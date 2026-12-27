@@ -29,7 +29,16 @@
         <!-- SIDEBAR CONTAINER -->
         <div class="sidebar-container">
             <div class="sidebar-body">
-                SIDEBAR SECTION
+                <div class="nav-conatiner">
+                    <ul>
+                        <li>Overview</li>
+                        <li>Manage Contacts</li>
+                    </ul>
+                </div>
+
+                <div class="account-container">
+                    <button type="submit">Logout</button>
+                </div>
             </div>
         </div>
 
