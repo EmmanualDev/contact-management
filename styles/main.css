@@ -190,3 +190,9 @@ body {
     cursor: pointer;
     text-decoration-color: #D4AF62;
 }
+
+/* REMOVE THE EFFECT OF ANCHOR */
+.sidebar-menu li a {
+    text-decoration: none;
+    color: inherit;
+}
