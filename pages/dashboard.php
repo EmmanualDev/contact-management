@@ -1,5 +1,11 @@
 <?php 
     session_start();
+
+    // REVERT USER TO LOGIN IF DON'T HAVE A SESSION
+    if (!isset($_SESSION['user_id'])) {
+        header("Location: ../index.php?page=login");
+        exit();
+    }
 ?>
 <!DOCTYPE html>
 <html lang="en">
