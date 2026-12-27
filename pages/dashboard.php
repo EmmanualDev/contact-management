@@ -23,5 +23,23 @@
             </span>
         </div>
      </section>
+
+     <!-- SIDEBAR AND CONTENT PANE SECTION -->
+      <section class="main-container">
+        <!-- SIDEBAR CONTAINER -->
+        <div class="sidebar-container">
+            <div class="sidebar-body">
+
+            </div>
+        </div>
+
+        <!-- CONTENT CONTAINER -->
+         <div class="content-container">
+            <div class="content-body">
+                
+            </div>
+         </div>
+      </section>
+
 </body>
 </html>
