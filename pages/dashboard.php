@@ -7,14 +7,14 @@
         exit();
     }
 
-    $page = $_GET['page'] ?? 'overview';
+    $pane = $_GET['pane'] ?? 'overview';
 
-    $allowedPages = [
+    $allowedPanes = [
         'overview',
         'contacts'
     ];
 
-    if (!in_array($page, $allowedPages, true)) {
+    if (!in_array($pane, $allowedPanes, true)) {
         $page = 'overview';
     }
 ?>
@@ -48,8 +48,12 @@
             <div class="sidebar-body">
                 <div class="sidebar-menu">
                     <ul>
-                        <li>Overview</li>
-                        <li>Manage Contacts</li>
+                        <li>
+                            <a href="/contact-management/index.php?page=overview">Overview</a>
+                        </li>
+                        <li>
+                           <a href="../index.php?page=contacts">Manage Contacts</a> 
+                        </li>
                     </ul>
                 </div>
 
@@ -65,7 +69,7 @@
          <div class="content-container">
             <div class="content-body">
                 <?php 
-                    require "pages/$page.php";
+                    require "panes/$pane.php";
                 ?>
             </div>
          </div>
