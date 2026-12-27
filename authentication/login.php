@@ -12,19 +12,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit; // Stop execution if email is invalid     
     } 
 
-    // CHECK IF EMAIL EXISTS
-    if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-        $sql = "SELECT * FROM authentication WHERE email = :email";
-        $stmt = $pdo->prepare($sql);
-        $stmt->execute([':email' => $email]);
-        $result = $stmt->fetch(PDO::FETCH_ASSOC);
-
-        if ($result) {
-            echo "Email already exists in the database.";
-            exit; // Stop execution if email already exists
-        }
-    }
-
     //PASSWORD VALIDATION
        if (strlen($password) < 8) {
         echo "Password must be at least 8 characters long.";
