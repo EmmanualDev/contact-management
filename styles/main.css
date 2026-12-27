@@ -137,6 +137,7 @@ body {
 .sidebar-container {
     padding: 20px;
     border-right: 1px solid lightgray;
+    display: flex;
 }
 
 /* removing bullet points */
@@ -144,6 +145,7 @@ body {
     list-style: none;
 }
 
+/* SETTING STYLING FOR SIDEBODY UL */
 .sidebar-body ul {
     flex: 1;
     display: flex;
@@ -151,4 +153,32 @@ body {
     flex-direction: column;
     gap: 20px;
     padding: 20px;
+}
+
+.sidebar-body {
+    flex: 1;
+    display: flex;
+    flex-direction:column;
+    justify-content:space-between;
+    align-items: center;
+}
+
+.content-container {
+    flex: 1;
+    padding: 20px;
+}
+
+.sidebar-footer button {
+    width: 100%;
+    border: 1px solid lightgray;
+    border-radius: 30px;
+    padding: 10px;
+    background-color: #163A63;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.sidebar-footer button:hover {
+    background-color: #D4AF62;
+    border: 1px solid lightgray;
 }
