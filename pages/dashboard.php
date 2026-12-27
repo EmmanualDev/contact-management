@@ -29,12 +29,16 @@
         <!-- SIDEBAR CONTAINER -->
         <div class="sidebar-container">
             <div class="sidebar-body">
-                <ul>
-                    <li>Overview</li>
-                    <li>Manage Contacts</li>
-                </ul>
+                <div class="sidebar-menu">
+                    <ul>
+                        <li>Overview</li>
+                        <li>Manage Contacts</li>
+                    </ul>
+                </div>
 
-                <button type="submit">Logout</button>
+                <div class="sidebar-footer">
+                    <button type="submit">Logout</button>
+                </div>
             </div>
         </div>
 
