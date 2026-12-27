@@ -182,3 +182,11 @@ body {
     background-color: #D4AF62;
     border: 1px solid lightgray;
 }
+
+
+/* SETTING HOVER EFFECT FOR SIDE BAR LI */
+.sidebar-menu li:hover {
+    text-decoration: underline;
+    cursor: pointer;
+    text-decoration-color: #D4AF62;
+}
