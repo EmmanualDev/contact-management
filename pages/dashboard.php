@@ -43,7 +43,9 @@
                 </div>
 
                 <div class="sidebar-footer">
-                    <button type="submit">Logout</button>
+                    <form action="authentication/logout.php" method="POST">
+                        <button type="submit">Logout</button>
+                    </form>
                 </div>
             </div>
         </div>
