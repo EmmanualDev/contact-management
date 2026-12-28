@@ -1,3 +1,14 @@
+<?php
+    require_once "./config/database.php";
+
+    // FETCHING RECORDS FROM MYSQL
+    $sql = "SELECT * FROM contacts";
+    $stmt = $pdo->prepare($sql);
+    $stmt->execute();
+    $contacts = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+?>
+
 <section class="overview-container">
     <div class="overview-header-section">
         <span class="overview-heading-text">
@@ -70,7 +81,33 @@
 
     <div class="overview-recently-tables">
         <div class="recently-added-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Surname</th>
+                        <th>Email</th>
+                        <th>Home Address</th>
+                        <th>Cell</th>
+                        <th>Department</th>
+                        <th>Company</th>
+                    </tr>
+                </thead>
 
+                <tbody>
+                    <?php  foreach($contacts as $contact): ?>
+                        <tr>
+                            <td><?= htmlspecialchars($contact['name']) ?></td>
+                            <td><?= htmlspecialchars($contact['surname']) ?></td>
+                            <td><?= htmlspecialchars($contact['email']) ?></td>
+                            <td><?= htmlspecialchars($contact['home+address']) ?></td>
+                            <td><?= htmlspecialchars($contact['cell']) ?></td>
+                            <td><?= htmlspecialchars($contact['department']) ?></td>
+                            <td><?= htmlspecialchars($contact['company']) ?></td>
+                        </tr>
+                    <?php endforeach; ?>
+                </tbody>
+            </table>
         </div>
 
         <div class="recent-activity-table">
