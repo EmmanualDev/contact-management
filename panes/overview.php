@@ -50,6 +50,7 @@
                         0
                     </span>
                 </div>
+            </div>
 
                 <!-- FOURTH CARD -->
                 <div class="fourth-card">
@@ -64,7 +65,6 @@
                         </span>
                     </div>
                 </div>
-            </div>
         </div>
     </div>
 
