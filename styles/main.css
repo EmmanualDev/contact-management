@@ -224,13 +224,29 @@ body {
     border:1px solid lightgray;
     padding:40px;
     border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
 }
 
 /* box shadows for cards */
 .first-card, .third-card {
     box-shadow: 0px 2px 0px 0px #163A63;
+    font-weight: bold;
 }
 
 .second-card, .fourth-card {
     box-shadow: 0px 2px 0px 0px #D4AF62;
+    font-weight: bold;
+}
+
+.second-card-value, .fourth-card-value {
+    color:#D4AF62;
+}
+
+.first-card-value, .third-card-value {
+    color:#163A63;
 }
