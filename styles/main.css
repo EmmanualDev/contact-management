@@ -250,3 +250,45 @@ body {
 .first-card-value, .third-card-value {
     color:#163A63;
 }
+
+/* TABLE STYLING */
+.recently-added-table {
+    width: 100%;
+    background: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background: #F3F6FA;
+}
+
+th {
+    padding: 14px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #475467;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+td {
+    padding: 15px 18px;
+    font-size: 14px;
+    color: #344054;
+    border-bottom: 1px solid #EAECF0;
+}
+
+tbody tr:hover {
+    background: #F8FAFC;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
