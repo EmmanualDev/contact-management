@@ -210,3 +210,26 @@ body {
     flex-direction: column;
     gap: 10px;
 }
+
+.cards {
+    display: flex;
+    justify-content: center;
+    /* set padding */
+    padding:20px;
+}
+
+/* setting styling for the cards */
+.first-card, .second-card, .third-card, .fourth-card {
+    border:1px solid lightgray;
+    padding:20px;
+    border-radius: 10px;
+}
+
+/* box shadows for cards */
+.first-card, .third-card {
+    box-shadow: 0px 2px 0px 0px #163A63;
+}
+
+.second-card, .fourth-card {
+    box-shadow: 0px 2px 0px 0px #D4AF62;
+}
