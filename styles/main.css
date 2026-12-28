@@ -213,15 +213,16 @@ body {
 
 .cards {
     display: flex;
-    justify-content: center;
+    justify-content:space-between;
+    align-items: center;
     /* set padding */
-    padding:20px;
+    padding:50px;
 }
 
 /* setting styling for the cards */
 .first-card, .second-card, .third-card, .fourth-card {
     border:1px solid lightgray;
-    padding:20px;
+    padding:40px;
     border-radius: 10px;
 }
 
