@@ -197,3 +197,16 @@ body {
     text-decoration: none;
     color: inherit;
 }
+
+/* OVERVIEW SECTION STYLING */
+/* Setting padding for container */
+.overview-container {
+    padding: 20px;
+}
+
+.overview-header-section {
+    display: flex;
+    align-items: left;
+    flex-direction: column;
+    gap: 10px;
+}
