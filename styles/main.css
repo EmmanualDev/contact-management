@@ -392,3 +392,40 @@ dialog::backdrop {
 .add-modal-form form input:focus{
     border-color: #163A63;
 }
+
+
+/* setting display between buttons */
+.buttons-container{
+    display: flex;
+    justify-content: space-between;
+}
+/* STYLING FOR BUTTON CONTAINER */
+.buttons-container .actions-button, 
+.buttons-container .close-button {
+    padding: 8px;
+    border: 1px solid lightgray;
+    border-radius: 20px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+/* SETTING COLOR FOR BUTTONS */
+.buttons-container .actions-button {
+    background-color: #163A63; 
+}
+
+.buttons-container .actions-button:hover {
+    background-color: #D4AF62; 
+}
+
+.buttons-container .close-button {
+    background-color: #B54747; 
+}
+
+.buttons-container .close-button:hover {
+    background-color: #963B3B; 
+}
+
+
+
+
