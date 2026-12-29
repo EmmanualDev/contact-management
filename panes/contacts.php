@@ -27,7 +27,7 @@
                 <input type="search" placeholder="Search contacts by name, email or company...">
             </form>
             <div class="add-contacts-button-container">
-                <button data-modal="addModal">Add Contacts</button>
+                <button onclick="document.getElementById('addModal').showModal()">Add Contacts</button>
             </div>
         </div>
 
@@ -62,3 +62,5 @@
         </div>
     </div>
 </section>
+
+<?php require __DIR__ . '/../modals/add.modal.php' ?>
