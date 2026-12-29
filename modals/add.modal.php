@@ -17,9 +17,9 @@
                 <input type="text" name="company" placeholder="Company">
 
                 <div class="buttons-container">
-                    <button type="submit">Save Contact</button>
+                    <button class="actions-button" type="submit">Save Contact</button>
                 
-                    <button type="button"
+                    <button class="close-button" type="button"
                         onclick="document.getElementById('addModal').close()">
                         Close
                     </button>
