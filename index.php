@@ -23,6 +23,10 @@ if (array_key_exists($page, $routes)) {
     
     <!-- Connecting stylesheet to html file -->
     <link rel="stylesheet" href="styles/main.css">
+
+    <!-- FontAwesome CDN -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
     <title>KOBI - Contact Manager</title>
 </head>
 <body>
