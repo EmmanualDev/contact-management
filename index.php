@@ -23,13 +23,11 @@ if (array_key_exists($page, $routes)) {
     
     <!-- Connecting stylesheet to html file -->
      <link rel="stylesheet" href="styles/main.css">
+     <script src="./scripts/script.js" defer></script>
     <title>KOBI - Contact Manager</title>
 </head>
 <body>
     
     <?php require $pageFile; ?>
-
-
-<script src="./scripts/script.js" defer></script>
 </body>
 </html>
