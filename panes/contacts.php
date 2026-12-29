@@ -59,13 +59,13 @@
                             <td>
                                 <div class="action-buttons">
                                     <div class="update-button">
-                                        <button>
+                                        <button onclick="document.getElementById('updateModal').showModal()">
                                             <i class="fa-solid fa-pen"></i>
                                         </button>
                                     </div>
 
                                     <div class="delete-button">
-                                        <button>
+                                        <button onclick="document.getElementById('deleteModal').showModal()">
                                             <i class="fa-solid fa-trash-can"></i>
                                         </button>
                                     </div>
