@@ -59,7 +59,17 @@
                             <td>
                                 <div class="action-buttons">
                                     <div class="update-button">
-                                        <button onclick="document.getElementById('updateModal').showModal()">
+                                        <button
+                                            onclick="openUpdateModal(this)"
+                                            data-id="<?= $contact['id'] ?>"
+                                            data-name="<?= htmlspecialchars($contact['name'], ENT_QUOTES) ?>"
+                                            data-surname="<?= htmlspecialchars($contact['surname'], ENT_QUOTES) ?>"
+                                            data-email="<?= htmlspecialchars($contact['email'], ENT_QUOTES) ?>"
+                                            data-home_address="<?= htmlspecialchars($contact['home_address'], ENT_QUOTES) ?>"
+                                            data-cell="<?= htmlspecialchars($contact['cell'], ENT_QUOTES) ?>"
+                                            data-department="<?= htmlspecialchars($contact['department']), ENT_QUOTES ?>"
+                                            data-company="<?= htmlspecialchars($contact['company'], ENT_QUOTES) ?>"
+                                        >
                                             <i class="fa-solid fa-pen"></i>
                                         </button>
                                     </div>
