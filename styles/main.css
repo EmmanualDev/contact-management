@@ -354,11 +354,17 @@ tbody tr:last-child td {
 dialog {
     width: 400px;
     padding: 30px;
-    border: none;
+    border: 1px solid lightgray;
     border-radius: 10px;
     margin: auto;
+    text-align: center;
 }
 
 dialog::backdrop {
     background: rgba(0, 0, 0, 0.5);
+}
+
+/* setting color for add contact modal */
+.add-modal-heading-text {
+    color: #163A63;
 }
