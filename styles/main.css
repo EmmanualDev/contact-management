@@ -426,6 +426,40 @@ dialog::backdrop {
     background-color: #963B3B; 
 }
 
+/* STYLING FOR ACTION BUTTONS */
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap:20px;
+}
+
+.action-buttons .update-button button, 
+.action-buttons .delete-button button {
+    padding: 8px;
+    border:1px solid lightgray;
+    border-radius: 20px;
+    cursor: pointer;
+    color: #FFFFFF;
+}
+
+.action-buttons .update-button button {
+    background-color: #163A63;
+}
+
+.action-buttons .update-button button:hover {
+    background-color: #D4AF62;
+}
+
+.action-buttons .delete-button button {
+    background-color: #B54747;
+}
+
+.action-buttons .delete-button button:hover {
+    background-color: #963B3B;
+}
+
+
+
 
 
 
