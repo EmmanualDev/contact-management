@@ -1,7 +1,6 @@
 <?php 
 
 require_once "./config/database.php";
-require_once "./helpers/validation.php";
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
