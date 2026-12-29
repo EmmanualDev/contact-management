@@ -349,3 +349,24 @@ tbody tr:last-child td {
     outline: none;
     border-color:#163A63;
 }
+
+/* STYLING FOR MODALS */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
