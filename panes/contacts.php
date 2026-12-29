@@ -23,7 +23,9 @@
 
     <div class="contacts-table-container">
         <div class="search-bar-section">
-
+            <form action="" method="">
+                <input type="search" placeholder="Search contacts by name, email or company...">
+            </form>
         </div>
 
         <div class="table-section">
