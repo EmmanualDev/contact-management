@@ -11,17 +11,19 @@
                 <input type="text" name="name" placeholder="Name">
                 <input type="text" name="surname" placeholder="Surname">
                 <input type="email" name="email" placeholder="Email Address">
-                <input type="text" name="home_address" placeholder="Home Address">
+                <textarea type="text" name="home_address" placeholder="Home Address">
                 <input type="number" name="cell" placeholder="Cell">
                 <input type="text" name="department" placeholder="Department">
                 <input type="text" name="company" placeholder="Company">
 
-                <button type="submit">Save Contact</button>
+                <div class="buttons-container">
+                    <button type="submit">Save Contact</button>
                 
-                <button type="button"
-                    onclick="document.getElementById('addModal').close()">
-                    Close
-                </button>
+                    <button type="button"
+                        onclick="document.getElementById('addModal').close()">
+                        Close
+                    </button>
+                </div>
             </form>
         </div>
     </div>
