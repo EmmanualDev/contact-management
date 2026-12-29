@@ -26,6 +26,9 @@
             <form action="" method="">
                 <input type="search" placeholder="Search contacts by name, email or company...">
             </form>
+            <div class="add-contacts-button-container">
+                <button type="submit">Add Contacts</button>
+            </div>
         </div>
 
         <div class="table-section">
