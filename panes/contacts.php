@@ -1,12 +1,12 @@
 <section class="contacts-container">
     <div class="contacts-header-section">
         <span class="contacts-heading-text">
-            Manage contacts
+            <h2>Manage contacts</h2>
         </span>
 
-        <span class="contacts-subheading-text">
+        <p class="contacts-subheading-text">
             View, add, update and manage all your contacts in one place.
-        </span>
+        </p>
     </div>
 
     <div class="contacts-table-container">
