@@ -27,7 +27,7 @@
                 <input type="search" placeholder="Search contacts by name, email or company...">
             </form>
             <div class="add-contacts-button-container">
-                <button type="submit">Add Contacts</button>
+                <button data-modal="addModal">Add Contacts</button>
             </div>
         </div>
 
