@@ -109,9 +109,5 @@
                 </tbody>
             </table>
         </div>
-
-        <div class="recent-activity-table">
-
-        </div>
     </div>
 </section>
