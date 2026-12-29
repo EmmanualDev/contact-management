@@ -28,6 +28,8 @@ if (array_key_exists($page, $routes)) {
 <body>
     
     <?php require $pageFile; ?>
-    
+
+
+<script src="./scripts/script.js" defer></script>
 </body>
 </html>
