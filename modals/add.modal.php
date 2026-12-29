@@ -7,7 +7,7 @@
         </div>
 
         <div class="add-modal-form">
-            <form action="/contact-features/add.php" method="POST">
+            <form action="contact-features/add.php" method="POST">
                 <input type="text" name="name" placeholder="Name">
                 <input type="text" name="surname" placeholder="Surname">
                 <input type="email" name="email" placeholder="Email Address">
