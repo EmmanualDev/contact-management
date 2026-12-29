@@ -179,6 +179,7 @@ body {
     cursor: pointer;
 }
 
+/* HOVER EFFECT FOR LOGOUT BUTTON */
 .sidebar-footer button:hover {
     background-color: #D4AF62;
     border: 1px solid lightgray;
@@ -200,11 +201,11 @@ body {
 
 /* OVERVIEW SECTION STYLING */
 /* Setting padding for container */
-.overview-container {
+.overview-container, .contacts-container {
     padding: 20px;
 }
 
-.overview-header-section {
+.overview-header-section, .contacts-header-section {
     display: flex;
     align-items: left;
     flex-direction: column;
