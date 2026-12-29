@@ -365,12 +365,14 @@ dialog::backdrop {
 }
 
 /* setting color for add contact modal */
-.add-modal-heading-text {
+.add-modal-heading-text, 
+.update-modal-heading-text {
     color: #163A63;
 }
 
 /* SETTING FLEX DISPLAY */
-.add-modal-form form {
+.add-modal-form form, 
+.update-modal-form form {
     flex:1;
     display: flex;
     flex-direction: column;
@@ -378,18 +380,21 @@ dialog::backdrop {
     gap: 20px;
 }
 
-.add-modal-form form input{
+.add-modal-form form input, 
+.update-modal-form form input {
     padding: 10px;
     border-radius: 20px;
     outline: none;
     border: 1px solid lightgray;
 }
 
-.add-modal-form form input:hover{
+.add-modal-form form input:hover, 
+.update-modal-form form input:hover {
     border-color: #163A63;
 }
 
-.add-modal-form form input:focus{
+.add-modal-form form input:focus, 
+.update-modal-form form input:focus {
     border-color: #163A63;
 }
 
