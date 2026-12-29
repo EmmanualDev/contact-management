@@ -27,6 +27,9 @@ if (array_key_exists($page, $routes)) {
     <!-- FontAwesome CDN -->
      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 
+     <!-- SCRIPTS CONNECTION TO PHP -->
+     <script src="./scripts/script.js" defer></script>
+
     <title>KOBI - Contact Manager</title>
 </head>
 <body>
