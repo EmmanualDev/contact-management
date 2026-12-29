@@ -100,7 +100,7 @@
                             <td><?= htmlspecialchars($contact['name']) ?></td>
                             <td><?= htmlspecialchars($contact['surname']) ?></td>
                             <td><?= htmlspecialchars($contact['email']) ?></td>
-                            <td><?= htmlspecialchars($contact['home+address']) ?></td>
+                            <td><?= htmlspecialchars($contact['home_address']) ?></td>
                             <td><?= htmlspecialchars($contact['cell']) ?></td>
                             <td><?= htmlspecialchars($contact['department']) ?></td>
                             <td><?= htmlspecialchars($contact['company']) ?></td>
