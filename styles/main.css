@@ -339,3 +339,13 @@ tbody tr:last-child td {
 .add-contacts-button-container button:hover {
     background-color:#1E6B49 ;
 }
+
+/* EFFECTS FOR SEARCH BAR INPUT */
+.search-bar-section input:hover {
+    border-color:#163A63;
+}
+
+.search-bar-section input:focus {
+    outline: none;
+    border-color:#163A63;
+}
