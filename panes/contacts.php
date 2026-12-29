@@ -42,6 +42,7 @@
                         <th>Cell</th>
                         <th>Department</th>
                         <th>Company</th>
+                        <th>Actions</th>
                     </tr>
                 </thead>
 
@@ -55,6 +56,21 @@
                             <td><?= htmlspecialchars($contact['cell']) ?></td>
                             <td><?= htmlspecialchars($contact['department']) ?></td>
                             <td><?= htmlspecialchars($contact['company']) ?></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <div class="update-button">
+                                        <button>
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+                                    </div>
+
+                                    <div class="delete-button">
+                                        <button>
+                                            <i class="fa-solid fa-trash-can"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </td>
                         </tr>
                     <?php endforeach; ?>
                 </tbody>
