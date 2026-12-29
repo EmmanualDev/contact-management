@@ -1,4 +1,4 @@
-<section class="modal-overlay" id="addModal">
+<dialog id="addModal">
     <div class="modal">
         <div class="modal-heading-container">
             <span class="add-modal-heading-text">
@@ -17,10 +17,13 @@
                     <input type="text" name="department" placeholder="Department">
                     <input type="text" name="company" placeholder="Company">
 
-                    <button type="submit">Add Contact</button>
-                    <button class="close-modal">Close</button>
+                    <button type="submit">Save Contact</button>
+                    <button type="button"
+                        onclick="document.getElementById('addModal').close()">
+                        Close
+                    </button>
                 </form>
             </div>
         </div>
     </div>
-</section>
+</dialog>
