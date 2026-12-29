@@ -297,4 +297,45 @@ tbody tr:last-child td {
 /* MANAGE Contacts stylnig */
 .contacts-table-container {
     padding: 20px;
+
+    /* SETTING CONTAINER TO FLEX DISPLAY AND SETTING A GAP */
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+/* STYLING FOR SEARCH BAR*/
+.search-bar-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.search-bar-section form {
+    flex: 1;
+    min-width: 0;
+}
+
+.search-bar-section input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.add-contacts-button-container button {
+    width: 150px;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    background: #25845B;
+    color: white;
+    cursor: pointer;
+}
+
+/* HOVER EFFECT FOR BUTTON */
+.add-contacts-button-container button:hover {
+    background-color:#1E6B49 ;
 }
