@@ -80,3 +80,4 @@
 </section>
 
 <?php require __DIR__ . '/../modals/add.modal.php' ?>
+<?php require __DIR__ . '/../modals/update.modal.php' ?>
