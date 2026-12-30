@@ -1,6 +1,10 @@
+
+// =========================
+// UPDATE CONTACT MODAL
+// =========================
+
 function openUpdateModal(button) {
 
-    // GETTING DATA FROM BUTTON
     const id = button.dataset.id;
     const name = button.dataset.name;
     const surname = button.dataset.surname;
@@ -10,7 +14,6 @@ function openUpdateModal(button) {
     const department = button.dataset.department;
     const company = button.dataset.company;
 
-    // POPULATING INPUT FIELDS
     document.getElementById('update-id').value = id;
     document.getElementById('update-name').value = name;
     document.getElementById('update-surname').value = surname;
@@ -20,21 +23,29 @@ function openUpdateModal(button) {
     document.getElementById('update-department').value = department;
     document.getElementById('update-company').value = company;
 
-    // OPEN MODAL
     document.getElementById('updateModal').showModal();
 }
 
+
+// =========================
+// SEARCH CONTACTS
+// =========================
+
 const searchInput = document.getElementById('searchInput');
 
-searchInput.addEventListener('input', function () {
+if (searchInput) {
 
-    const searchValue = this.value;
+    searchInput.addEventListener('input', function () {
 
-    fetch(`contact-features/search.php?search=${encodeURIComponent(searchValue)}`)
-        .then(response => response.json())
-        .then(data => {
+        const searchValue = this.value;
 
-            const tableBody = document.getElementById('contactsTableBody');
+        fetch(`contact-features/search.php?search=${encodeURIComponent(searchValue)}`)
+            .then(response => response.json())
+            .then(data => {
+
+                const tableBody = document.getElementById('contactsTableBody');
+
+                if (!tableBody) return;
 
                 tableBody.innerHTML = '';
 
@@ -82,11 +93,16 @@ searchInput.addEventListener('input', function () {
 
                 });
 
-        })
-        .catch(error => console.error(error));
+            })
+            .catch(error => console.error('Search error:', error));
 
-});
+    });
+}
 
+
+// =========================
+// ESCAPE HTML
+// =========================
 
 function escapeHTML(value) {
     return String(value ?? '').replace(/[&<>"']/g, char => ({
@@ -99,37 +115,49 @@ function escapeHTML(value) {
 }
 
 
+// =========================
+// MOBILE BURGER MENU
+// =========================
+
 const burgerMenu = document.getElementById('burgerMenu');
 const sidebar = document.getElementById('sidebar');
 const mobileOverlay = document.getElementById('mobileOverlay');
 
-burgerMenu.addEventListener('click', function () {
+if (burgerMenu && sidebar && mobileOverlay) {
 
-    document.body.classList.toggle('sidebar-open');
+    burgerMenu.addEventListener('click', function () {
 
-    const isOpen = document.body.classList.contains('sidebar-open');
+        document.body.classList.toggle('sidebar-open');
 
-    burgerMenu.setAttribute('aria-expanded', isOpen);
+        const isOpen = document.body.classList.contains('sidebar-open');
 
-    burgerMenu.textContent = isOpen ? '✕' : '☰';
-    burgerMenu.setAttribute(
-        'aria-label',
-        isOpen ? 'Close navigation menu' : 'Open navigation menu'
-    );
-});
+        burgerMenu.textContent = isOpen ? '✕' : '☰';
 
-// Close menu when overlay is clicked
-mobileOverlay.addEventListener('click', closeSidebar);
+        burgerMenu.setAttribute('aria-expanded', isOpen);
 
-// Close menu when a navigation link is clicked
-sidebar.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', closeSidebar);
-});
+        burgerMenu.setAttribute(
+            'aria-label',
+            isOpen ? 'Close navigation menu' : 'Open navigation menu'
+        );
 
-function closeSidebar() {
-    document.body.classList.remove('sidebar-open');
+    });
 
-    burgerMenu.textContent = '☰';
-    burgerMenu.setAttribute('aria-expanded', 'false');
-    burgerMenu.setAttribute('aria-label', 'Open navigation menu');
+    mobileOverlay.addEventListener('click', closeSidebar);
+
+    sidebar.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', closeSidebar);
+    });
+
+    function closeSidebar() {
+
+        document.body.classList.remove('sidebar-open');
+
+        burgerMenu.textContent = '☰';
+
+        burgerMenu.setAttribute('aria-expanded', 'false');
+
+        burgerMenu.setAttribute('aria-label', 'Open navigation menu');
+
+    }
+
 }
