@@ -253,6 +253,11 @@ body {
 }
 
 /* TABLE STYLING */
+.overview-recently-tables {
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
 .recently-added-table, .table-section {
     width: 100%;
     background: #FFFFFF;
