@@ -31,6 +31,16 @@
     <!-- HEADER SECTION -->
      <section class="header-container">
         <div class="header">
+
+            <button 
+                type="button"
+                class="burger-menu"
+                id="burgerMenu"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+                <i class="fa-solid fa-tower-control"></i>
+            </button>
             <span class="header-text">
                 Kobi                
             </span>
@@ -44,7 +54,7 @@
      <!-- SIDEBAR AND CONTENT PANE SECTION -->
       <section class="main-container">
         <!-- SIDEBAR CONTAINER -->
-        <div class="sidebar-container">
+        <div class="sidebar-container" id="sidebar">
             <div class="sidebar-body">
                 <div class="sidebar-menu">
                     <ul>
@@ -83,6 +93,10 @@
                 </footer>
             </div>
         </section>
+
+    
+        <!-- DARK BACKGROUND WHEN MENU IS OPEN -->
+    <button class="mobile-overlay" id="mobileOverlay" aria-label="Close navigation menu"></button>
 
 </body>
 </html>
