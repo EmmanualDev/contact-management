@@ -7,6 +7,7 @@
     $stmt = $pdo->prepare($sql);
     $stmt->execute();
     $contacts = $stmt->fetchAll(PDO::FETCH_ASSOC);
+    
 
 ?>
 
@@ -24,7 +25,7 @@
     <div class="contacts-table-container">
         <div class="search-bar-section">
             <form action="" method="">
-                <input type="search" placeholder="Search contacts by name, email or company...">
+                <input type="search" id="searchInput" placeholder="Search contacts by name, email or company...">
             </form>
             <div class="add-contacts-button-container">
                 <button onclick="document.getElementById('addModal').showModal()">Add Contacts</button>
@@ -46,7 +47,7 @@
                     </tr>
                 </thead>
 
-                <tbody>
+                <tbody id="contactsTableBody">
                     <?php  foreach($contacts as $contact): ?>
                         <tr>
                             <td><?= htmlspecialchars($contact['name']) ?></td>
