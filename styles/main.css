@@ -371,13 +371,15 @@ dialog::backdrop {
 
 /* setting color for add contact modal */
 .add-modal-heading-text, 
-.update-modal-heading-text {
+.update-modal-heading-text,
+.modal-heading-container h2 {
     color: #163A63;
 }
 
 /* SETTING FLEX DISPLAY */
 .add-modal-form form, 
-.update-modal-form form {
+.update-modal-form form,
+.delete-modal-form form {
     flex:1;
     display: flex;
     flex-direction: column;
@@ -401,6 +403,18 @@ dialog::backdrop {
 .add-modal-form form input:focus, 
 .update-modal-form form input:focus {
     border-color: #163A63;
+}
+
+/* STYLING FOR DELETE MODAL */
+.modal {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.first-name, .last-name {
+    color: #D4AF62;
+    font-weight: bold;
 }
 
 
