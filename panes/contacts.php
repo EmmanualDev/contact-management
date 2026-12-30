@@ -75,7 +75,7 @@
                                     </div>
 
                                     <div class="delete-button">
-                                        <button onclick="document.getElementById('deleteModal').showModal()">
+                                        <button onclick="window.location.href='?page=dashboard&pane=contacts&delete_id=<?= $contact['id'] ?>'">
                                             <i class="fa-solid fa-trash-can"></i>
                                         </button>
                                     </div>
@@ -92,3 +92,11 @@
 <?php require __DIR__ . '/../modals/add.modal.php' ?>
 <?php require __DIR__ . '/../modals/update.modal.php' ?>
 <?php require __DIR__ . '/../modals/delete.modal.php' ?>
+
+<?php if ($contact): ?>
+
+<script>
+    document.getElementById('deleteModal').showModal();
+</script>
+
+<?php endif; ?>
