@@ -27,7 +27,7 @@
     <link rel="stylesheet" href="../styles/main.css">
 
      <!-- SCRIPTS CONNECTION TO PHP -->
-     <script src="./scripts/script.js" defer></script>
+     <script src="../scripts/script.js" defer></script>
     <title>KOBI - Dashboard</title>
 </head>
 <body>
