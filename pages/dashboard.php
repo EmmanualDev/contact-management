@@ -26,8 +26,6 @@
 
     <link rel="stylesheet" href="../styles/main.css">
 
-     <!-- SCRIPTS CONNECTION TO PHP -->
-     <script src="../scripts/script.js" defer></script>
     <title>KOBI - Dashboard</title>
 </head>
 <body>
@@ -100,6 +98,5 @@
     
         <!-- DARK BACKGROUND WHEN MENU IS OPEN -->
     <button class="mobile-overlay" id="mobileOverlay" aria-label="Close navigation menu"></button>
-
 </body>
 </html>
