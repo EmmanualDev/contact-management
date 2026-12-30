@@ -1,4 +1,3 @@
-
 # Contact Management System
 
 A simple web-based Contact Management System developed using PHP and MySQL. The application allows users to manage contact records through a responsive interface, providing functionality to create, view, update, delete, and filter contact information.
