@@ -23,3 +23,77 @@ function openUpdateModal(button) {
     // OPEN MODAL
     document.getElementById('updateModal').showModal();
 }
+
+const searchInput = document.getElementById('searchInput');
+
+searchInput.addEventListener('input', function () {
+
+    const searchValue = this.value;
+
+    fetch(`contact-features/search.php?search=${encodeURIComponent(searchValue)}`)
+        .then(response => response.json())
+        .then(data => {
+
+            const tableBody = document.getElementById('contactsTableBody');
+
+                tableBody.innerHTML = '';
+
+                data.forEach(contact => {
+
+                    const row = document.createElement('tr');
+
+                    row.innerHTML = `
+                        <td>${escapeHTML(contact.name)}</td>
+                        <td>${escapeHTML(contact.surname)}</td>
+                        <td>${escapeHTML(contact.email)}</td>
+                        <td>${escapeHTML(contact.home_address)}</td>
+                        <td>${escapeHTML(contact.cell)}</td>
+                        <td>${escapeHTML(contact.department)}</td>
+                        <td>${escapeHTML(contact.company)}</td>
+
+                        <td>
+                            <div class="action-buttons">
+                                <div class="update-button">
+                                    <button
+                                        onclick="openUpdateModal(this)"
+                                        data-id="${escapeHTML(contact.id)}"
+                                        data-name="${escapeHTML(contact.name)}"
+                                        data-surname="${escapeHTML(contact.surname)}"
+                                        data-email="${escapeHTML(contact.email)}"
+                                        data-home_address="${escapeHTML(contact.home_address)}"
+                                        data-cell="${escapeHTML(contact.cell)}"
+                                        data-department="${escapeHTML(contact.department)}"
+                                        data-company="${escapeHTML(contact.company)}"
+                                    >
+                                        <i class="fa-solid fa-pen"></i>
+                                    </button>
+                                </div>
+
+                                <div class="delete-button">
+                                    <button onclick="window.location.href='?page=dashboard&pane=contacts&delete_id=${encodeURIComponent(contact.id)}'">
+                                        <i class="fa-solid fa-trash-can"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </td>
+                    `;
+
+                    tableBody.appendChild(row);
+
+                });
+
+        })
+        .catch(error => console.error(error));
+
+});
+
+
+function escapeHTML(value) {
+    return String(value ?? '').replace(/[&<>"']/g, char => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#039;'
+    })[char]);
+}
