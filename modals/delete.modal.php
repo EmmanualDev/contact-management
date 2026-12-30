@@ -62,7 +62,7 @@
                         <button
                             class="close-button"
                             type="button"
-                            onclick="document.getElementById('deleteModal').close()">
+                            onclick="window.location.href='index.php?page=dashboard&pane=contacts'">
                             Cancel
                         </button>
 
