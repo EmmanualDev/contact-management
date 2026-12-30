@@ -80,6 +80,11 @@
     </div>
 
     <div class="overview-recently-tables">
+
+        <div class="recently-added-header-text">
+            <h3>Recently Added</h3>
+        </div>
+        
         <div class="recently-added-table">
             <table>
                 <thead>
