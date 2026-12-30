@@ -9,6 +9,48 @@
 
 ?>
 
+<?php 
+    // OBTAINING TOTAL RECORDS IN DATABASE
+    $total_records_sql = "SELECT COUNT(*) AS total_contacts FROM contacts";
+    $record_total_stmt = $pdo->prepare($total_records_sql);
+    $record_total_stmt->execute();
+
+    $totalContacts = $record_total_stmt->fetch(PDO::FETCH_ASSOC);
+?>
+
+<?php 
+    // OBTAINING TOTAL COMPANIES IN DATABASE
+    $total_companies_sql = "SELECT COUNT(DISTINCT company) AS total_companies FROM contacts";
+    $total_companies_stmt = $pdo->prepare($total_companies_sql);
+    $total_companies_stmt->execute();
+
+    $totalCompanies = $total_companies_stmt->fetch(PDO::FETCH_ASSOC);
+?>
+
+<?php 
+    // OBTAINING CURRENT MONTH CONTACT TOTAL (CREATION)
+    $new_contact_sql = "SELECT COUNT(*) AS new_contacts FROM contacts
+    WHERE MONTH(created_at) = MONTH(CURRENT_DATE())
+    AND YEAR(created_at) = YEAR(CURRENT_DATE())";
+
+    $new_contact_stmt = $pdo->prepare($new_contact_sql);
+    $new_contact_stmt->execute();
+
+    $new_contact_totals = $new_contact_stmt->fetch(PDO::FETCH_ASSOC);
+?>
+
+<?php 
+    // OBTAINING RECENTLY UPDATED CONTACT TOTAL
+    $updated_contact_sql = "SELECT COUNT(*) AS updated_contacts FROM contacts
+    WHERE MONTH(updated_at) = MONTH(CURRENT_DATE())
+    AND YEAR(updated_at) = YEAR(CURRENT_DATE())";
+
+    $updated_contact_stmt = $pdo->prepare($updated_contact_sql);
+    $updated_contact_stmt->execute();
+
+    $updated_contact_totals = $updated_contact_stmt->fetch(PDO::FETCH_ASSOC);
+?>
+
 <section class="overview-container">
     <div class="overview-header-section">
         <span class="overview-heading-text">
@@ -30,7 +72,7 @@
                 </div>
                 <div class="first-card-value-container">
                     <span class="first-card-value">
-                        0
+                        <?php echo $totalContacts['total_contacts']; ?>
                     </span>
                 </div>
             </div>
@@ -44,7 +86,7 @@
                 </div>
                 <div class="second-card-value-container">
                     <span class="second-card-value">
-                        0
+                        <?php echo $totalCompanies['total_companies']?>
                     </span>
                 </div>
             </div>
@@ -58,7 +100,7 @@
                 </div>
                 <div class="third-card-value-container">
                     <span class="third-card-value">
-                        0
+                        <?php echo $new_contact_totals['new_contacts'] ?>
                     </span>
                 </div>
             </div>
@@ -72,7 +114,7 @@
                     </div>
                     <div class="fourth-card-value-container">
                         <span class="fourth-card-value">
-                            0
+                            <?php echo $updated_contact_totals['updated_contacts'] ?>
                         </span>
                     </div>
                 </div>
@@ -84,7 +126,7 @@
         <div class="recently-added-header-text">
             <h3>Recently Added</h3>
         </div>
-        
+
         <div class="recently-added-table">
             <table>
                 <thead>
