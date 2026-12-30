@@ -6,7 +6,29 @@ This project was developed as a personal learning project to strengthen my backe
 
 ## Preview
 
-<!-- Add screenshots of your application  -->
+### 1. Login Page
+![Login Page](images/login.png)
+
+### 2. Registration Page
+![Registration Page](images/registration.png)
+
+### 3. Dashboard Overview
+![Dashboard](images/dashboard-overview.png)
+
+### 4. Contact Management
+![Contacts](images/contact-management.png)
+
+### 5. Add Contact
+![Add Contact](images/add-contact-form.png)
+
+### 6. Update Contact
+![Update Contact](images/update-contact-form.png)
+
+### 7. Delete Contact
+![Update Contact](images/delete-contact-form.png)
+
+### 8. Responsive Mobile Layout
+![Mobile Dashboard](images/mobile-responsiveness.png)
 
 ## Features
 
