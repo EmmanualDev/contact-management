@@ -39,7 +39,7 @@
                 aria-label="Open navigation menu"
                 aria-expanded="false"
             >
-                <i class="fa-solid fa-tower-control"></i>
+                ☰
             </button>
             <span class="header-text">
                 Kobi                
