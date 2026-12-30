@@ -131,15 +131,15 @@ if (burgerMenu && sidebar && mobileOverlay) {
 
         const isOpen = document.body.classList.contains('sidebar-open');
 
-        burgerMenu.textContent = isOpen ? '✕' : '☰';
+        console.log('Sidebar open:', isOpen);
+
+        if (isOpen) {
+            burgerMenu.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+        } else {
+            burgerMenu.innerHTML = '<i class="fa-solid fa-bars"></i>';
+        }
 
         burgerMenu.setAttribute('aria-expanded', isOpen);
-
-        burgerMenu.setAttribute(
-            'aria-label',
-            isOpen ? 'Close navigation menu' : 'Open navigation menu'
-        );
-
     });
 
     mobileOverlay.addEventListener('click', closeSidebar);
@@ -149,15 +149,10 @@ if (burgerMenu && sidebar && mobileOverlay) {
     });
 
     function closeSidebar() {
-
         document.body.classList.remove('sidebar-open');
 
-        burgerMenu.textContent = '☰';
+        burgerMenu.innerHTML = '<i class="fa-solid fa-bars"></i>';
 
         burgerMenu.setAttribute('aria-expanded', 'false');
-
-        burgerMenu.setAttribute('aria-label', 'Open navigation menu');
-
     }
-
 }
