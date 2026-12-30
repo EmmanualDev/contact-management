@@ -483,6 +483,127 @@ dialog::backdrop {
     background-color: #963B3B;
 }
 
+/* =========================
+   RESPONSIVE TABLES
+========================= */
+
+/* Allow content to shrink inside the main flex layout */
+.content-container {
+    min-width: 0;
+}
+
+/* Manage contacts table */
+.table-section {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.table-section table {
+    width: 100%;
+    min-width: 1050px;
+}
+
+/* Overview recently added table */
+.recently-added-table {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.recently-added-table table {
+    width: 100%;
+    min-width: 950px;
+}
+
+/* BURGER MENU - HIDDEN ON DESKTOP */
+.burger-menu {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: var(--black);
+}
+
+/* MOBILE OVERLAY - HIDDEN BY DEFAULT */
+.mobile-overlay {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+
+    /* HEADER */
+    .header {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .burger-menu {
+        display: block;
+    }
+
+    .header-text {
+        margin-right: auto;
+    }
+
+    .user-email {
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    /* SIDEBAR */
+    .sidebar-container {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: min(280px, 85vw);
+        z-index: 1001;
+        background: white;
+
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+
+        overflow-y: auto;
+    }
+
+    /* SHOW SIDEBAR */
+    body.sidebar-open .sidebar-container {
+        transform: translateX(0);
+    }
+
+    /* DARK OVERLAY */
+    .mobile-overlay {
+        display: block;
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        background: rgba(0, 0, 0, 0.45);
+        border: none;
+
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    body.sidebar-open .mobile-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* PREVENT CONTENT FROM OVERFLOWING */
+    .main-container {
+        min-width: 0;
+    }
+
+    .content-container {
+        min-width: 0;
+        width: 100%;
+    }
+}
+
 
 
 
