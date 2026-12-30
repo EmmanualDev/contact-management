@@ -214,23 +214,28 @@ body {
 
 .cards {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap:20px;
-    /* set padding */
-    padding:50px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 30px 0;
 }
 
 /* setting styling for the cards */
-.first-card, .second-card, .third-card, .fourth-card {
-    border:1px solid lightgray;
-    padding:40px;
+.first-card,
+.second-card,
+.third-card,
+.fourth-card {
+    border: 1px solid lightgray;
+    padding: 30px 20px;
     border-radius: 10px;
 
     display: flex;
     justify-content: center;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: 15px;
+
+    min-width: 0;
+    text-align: center;
 }
 
 /* box shadows for cards */
@@ -602,6 +607,39 @@ dialog::backdrop {
         min-width: 0;
         width: 100%;
     }
+}
+
+
+/* TABLET */
+@media screen and (max-width: 1024px) {
+
+    .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+}
+
+/* MOBILE */
+@media screen and (max-width: 600px) {
+
+    .overview-container {
+        padding: 10px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    .first-card,
+    .second-card,
+    .third-card,
+    .fourth-card {
+        padding: 25px 15px;
+    }
+
 }
 
 
