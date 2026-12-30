@@ -431,6 +431,7 @@ dialog::backdrop {
     border-radius: 20px;
     color: #FFFFFF;
     cursor: pointer;
+    outline: none;
 }
 
 /* SETTING COLOR FOR BUTTONS */
