@@ -33,14 +33,14 @@
      <section class="header-container">
         <div class="header">
 
-            <button 
+            <button
                 type="button"
                 class="burger-menu"
                 id="burgerMenu"
                 aria-label="Open navigation menu"
                 aria-expanded="false"
             >
-                ☰
+                <i class="fa-solid fa-bars"></i>
             </button>
             <span class="header-text">
                 Kobi                
